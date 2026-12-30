@@ -49,7 +49,7 @@ u32-index = []
 
 [dev-dependencies]
 criterion = "0.8"
-mimalloc = "0.1"
+mimalloc = "3.7"
 # Reference implementation with a slotmap index + generation key.
 fast-list = "0.1.8"
 
